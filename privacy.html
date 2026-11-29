@@ -25,8 +25,8 @@
 <!-- ============ TÜRKÇE ============ -->
 <section id="tr" lang="tr">
 <h1>Let It Fall: Domino Zinciri Gizlilik Politikası</h1>
-<p>Son güncelleme: 27 Kasım 2026</p>
-<p>Let It Fall: Domino Zinciri (bu metinde “oyun”) reklam gösterir (Google AdMob). Giriş yapmak isteğe bağlıdır; oyunun tamamı hesap açmadan oynanır.</p>
+<p>Son güncelleme: 30 Kasım 2026</p>
+<p>Let It Fall: Domino Zinciri (bu metinde “oyun”) reklam gösterir (Google AdMob) ve oyunu iyileştirmek için kullanımı ve çökmeleri ölçer (Google Firebase). Giriş yapmak isteğe bağlıdır; oyunun tamamı hesap açmadan oynanır.</p>
 
 <h2>Cihazında kalanlar</h2>
 <p>Ayarların, masadaki dizilişin ve gizlediğin oyuncuların listesi yalnızca cihazında saklanır; uygulamayı silince silinir. Rekorun ve oyuncu adın da cihazında tutulur; yalnızca sıralamaya katılırsan ya da giriş yaparsan cihazından çıkar (aşağıya bak).</p>
@@ -51,6 +51,11 @@
   <li>“Reklamları kaldır” satın alındığında reklam gösterilmez ve reklam bileşeni hiç başlatılmaz.</li>
 </ul>
 
+<h2>Analitik ve çökme raporları</h2>
+<p>Oyunu iyileştirmek için Google Firebase Analytics ve Firebase Crashlytics kullanırız. Analytics şunları işler: başlanan ve bitirilen bölümler (bölüm numarası, yıldız, kullanılan taş, kaybetme nedeni), serbest oyun turlarının sonucu, ipucu, atlama ve reklam izleme sayıları, satın alınan ürün, oyun dili ve cihaz modeli, iOS sürümü, ülke gibi teknik bilgiler. Bunlar cihazda üretilen rastgele bir uygulama kimliğiyle birlikte gönderilir; adın, e-postan ve hesap kimliğin gönderilmez.</p>
+<p>Crashlytics, oyun çöktüğünde ya da bir hata oluştuğunda hata ayrıntılarını, cihaz modelini, iOS sürümünü ve rastgele bir kurulum kimliğini Google'a gönderir. Bu raporlar yalnızca hataları bulup düzeltmek için kullanılır.</p>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de analitik, Google'ın rıza penceresindeki seçimine bağlıdır: rıza vermezsen Google yalnızca çerez ve kimlik içermeyen, toplu sayım için kullanılan sinyaller alır. Seçimini Ayarlar &gt; “Gizlilik seçenekleri” ile istediğin zaman değiştirebilirsin. Ayrıntılar: <a href="https://firebase.google.com/support/privacy">Firebase ve gizlilik</a>.</p>
+
 <h2>Sıralama ve oyuncu bildirme</h2>
 <p>Bir oyuncu adı yazarsan adın ve en yüksek puanın sıralamada herkese görünür. Giriş yapmadan ad yazarsan bu ikisi, cihazında rastgele üretilen bir kimlikle birlikte gönderilir.</p>
 <p>Uygunsuz adlar otomatik olarak süzülür. Bir oyuncuyu bildirirsen, bildirimle birlikte cihazının rastgele kimliği saklanır; birkaç farklı oyuncu tarafından bildirilen ad sıralamada herkesten gizlenir. Bildirimler, bildirilen ad değiştirildiğinde ya da hesap silindiğinde silinir.</p>
@@ -61,8 +66,8 @@
 <h2>Hukuki dayanaklar</h2>
 <ul>
   <li><b>Sözleşmenin ifası:</b> hesap, bulut kaydı ve sıralama (bu özellikleri sen istediğin için).</li>
-  <li><b>Açık rıza:</b> kişiselleştirilmiş reklamlar ve izleme, yasanın rıza istediği yerlerde.</li>
-  <li><b>Meşru menfaat:</b> kişiselleştirilmemiş reklamlar (oyunu ücretsiz sunabilmek için), uygunsuz adların süzülmesi, bildirimlerin değerlendirilmesi ve kötüye kullanımın önlenmesi.</li>
+  <li><b>Açık rıza:</b> kişiselleştirilmiş reklamlar ve izleme, yasanın rıza istediği yerlerde. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de analitik.</li>
+  <li><b>Meşru menfaat:</b> kişiselleştirilmemiş reklamlar (oyunu ücretsiz sunabilmek için), uygunsuz adların süzülmesi, bildirimlerin değerlendirilmesi ve kötüye kullanımın önlenmesi. Bu bölgelerin dışında analitik; her yerde çökme raporları (oyunun düzgün çalışması için).</li>
 </ul>
 
 <h2>Hakların</h2>
@@ -76,10 +81,11 @@
   <li>Bildirimler: bildirilen ad değişene ya da hesap silinene kadar.</li>
   <li>Sunucu kayıtları (log): barındırma sağlayıcımız Supabase'in kısa saklama süresi boyunca.</li>
   <li>Google'ın reklam verileri: Google'ın kendi politikalarına göre.</li>
+  <li>Analitik verileri: en çok 14 ay. Çökme raporları: 90 gün.</li>
 </ul>
 
 <h2>Uluslararası kullanıcılar</h2>
-<p>Hesap ve sıralama sunucularımız Avrupa Birliği'ndedir (Supabase). Google, reklam verilerini kendi güvenceleri altında senin ülken dışında da işleyebilir. Satın almaları Apple işler.</p>
+<p>Hesap ve sıralama sunucularımız Avrupa Birliği'ndedir (Supabase). Google, reklam, analitik ve çökme verilerini kendi güvenceleri altında senin ülken dışında da işleyebilir. Satın almaları Apple işler.</p>
 
 <h2>Çocuklar</h2>
 <p>Oyun 13 yaşından küçük çocuklara ya da ülkesindeki dijital rıza yaşının altındakilere yönelik değildir ve bilerek onların kişisel verisini toplamayız. Bir çocuğun verisinin bize ulaştığını düşünüyorsan yaz; sileriz.</p>
@@ -97,8 +103,8 @@
 <!-- ============ ENGLISH ============ -->
 <section id="en" lang="en">
 <h1>Let It Fall: Domino Chain Privacy Policy</h1>
-<p>Last updated: 27 November 2026</p>
-<p>Let It Fall: Domino Chain ("the game") shows advertising (Google AdMob). Signing in is optional; the whole game can be played without an account.</p>
+<p>Last updated: 30 November 2026</p>
+<p>Let It Fall: Domino Chain ("the game") shows advertising (Google AdMob) and measures usage and crashes to improve the game (Google Firebase). Signing in is optional; the whole game can be played without an account.</p>
 
 <h2>Data that stays on your device</h2>
 <p>Your settings, the tiles on the table and the list of players you have hidden are stored only on your device and removed when you delete the app. Your best score and player name are also kept on your device; they leave it only if you join the ranking or sign in (see below).</p>
@@ -123,6 +129,11 @@
   <li>If you buy "Remove ads", no ads are shown and the advertising component is never started.</li>
 </ul>
 
+<h2>Analytics and crash reports</h2>
+<p>To improve the game we use Google Firebase Analytics and Firebase Crashlytics. Analytics processes the following: levels started and finished (level number, stars, tiles used, reason for losing), the result of free-play rounds, the number of hints, skips and ads watched, the item purchased, and technical details such as the game language, device model, iOS version and country. These are sent together with a random app ID generated on your device; your name, email and account ID are not sent.</p>
+<p>When the game crashes or an error occurs, Crashlytics sends the error details, device model, iOS version and a random installation ID to Google. These reports are used only to find and fix errors.</p>
+<p>In the European Economic Area, the United Kingdom and Switzerland, analytics depends on your choice in Google's consent dialog: if you do not consent, Google receives only cookieless, identifier-free signals used for aggregate counting. You can change your choice at any time under Settings &gt; "Privacy options". Details: <a href="https://firebase.google.com/support/privacy">Firebase and privacy</a>.</p>
+
 <h2>Ranking and reports</h2>
 <p>If you enter a player name, your name and best score are visible to everyone in the ranking. Without an account, these two values are sent together with a random ID generated on your device.</p>
 <p>Offensive names are filtered automatically. When you report a player, the report is stored together with your device's random ID; a name reported by several different players is hidden from the ranking for everyone. Reports are deleted when the reported name is changed or the account is deleted.</p>
@@ -133,8 +144,8 @@
 <h2>Legal bases</h2>
 <ul>
   <li><b>Performance of a contract:</b> account, cloud save and ranking, because you ask for these features.</li>
-  <li><b>Consent:</b> personalised ads and tracking, where the law requires consent.</li>
-  <li><b>Legitimate interests:</b> non-personalised ads (so the game can be offered at no charge), filtering offensive names, handling reports and preventing abuse.</li>
+  <li><b>Consent:</b> personalised ads and tracking, where the law requires consent. Analytics in the European Economic Area, the United Kingdom and Switzerland.</li>
+  <li><b>Legitimate interests:</b> non-personalised ads (so the game can be offered at no charge), filtering offensive names, handling reports and preventing abuse. Analytics outside these regions; crash reports everywhere (so the game works properly).</li>
 </ul>
 
 <h2>Your rights</h2>
@@ -148,10 +159,11 @@
   <li>Reports: until the reported name is changed or the account is deleted.</li>
   <li>Server logs: for the short retention period of our hosting provider, Supabase.</li>
   <li>Google's advertising data: according to Google's own policies.</li>
+  <li>Analytics data: up to 14 months. Crash reports: 90 days.</li>
 </ul>
 
 <h2>International users</h2>
-<p>Our account and ranking servers are located in the European Union (Supabase). Google may process advertising data outside your country under its own safeguards. Purchases are processed by Apple.</p>
+<p>Our account and ranking servers are located in the European Union (Supabase). Google may process advertising, analytics and crash data outside your country under its own safeguards. Purchases are processed by Apple.</p>
 
 <h2>Children</h2>
 <p>The game is not directed at children under 13, or under the age of digital consent in their country, and we do not knowingly collect their personal data. If you believe a child's data has reached us, email us and we will delete it.</p>
@@ -169,8 +181,8 @@
 <!-- ============ DEUTSCH ============ -->
 <section id="de" lang="de">
 <h1>Datenschutzerklärung für Let It Fall: Domino Chain</h1>
-<p>Stand: 27. November 2026</p>
-<p>Let It Fall: Domino Chain („das Spiel“) zeigt Werbung (Google AdMob). Die Anmeldung ist freiwillig; du kannst das ganze Spiel ohne Konto spielen.</p>
+<p>Stand: 30. November 2026</p>
+<p>Let It Fall: Domino Chain („das Spiel“) zeigt Werbung (Google AdMob) und misst Nutzung und Abstürze, um das Spiel zu verbessern (Google Firebase). Die Anmeldung ist freiwillig; du kannst das ganze Spiel ohne Konto spielen.</p>
 
 <h2>Daten, die auf deinem Gerät bleiben</h2>
 <p>Deine Einstellungen, die Steine auf dem Tisch und die Liste der Spieler, die du ausgeblendet hast, werden nur auf deinem Gerät gespeichert und beim Löschen der App entfernt. Dein Rekord und dein Spielername liegen ebenfalls auf deinem Gerät; sie verlassen es nur, wenn du an der Rangliste teilnimmst oder dich anmeldest (siehe unten).</p>
@@ -195,6 +207,11 @@
   <li>Nach dem Kauf von „Werbung entfernen“ wird keine Werbung mehr gezeigt und die Werbekomponente gar nicht erst gestartet.</li>
 </ul>
 
+<h2>Analyse und Absturzberichte</h2>
+<p>Um das Spiel zu verbessern, nutzen wir Google Firebase Analytics und Firebase Crashlytics. Analytics verarbeitet Folgendes: begonnene und beendete Level (Levelnummer, Sterne, verwendete Steine, Grund für die Niederlage), das Ergebnis von Runden im freien Spiel, die Anzahl von Hinweisen, Überspringen und angesehenen Anzeigen, den gekauften Artikel sowie technische Angaben wie Spielsprache, Gerätemodell, iOS-Version und Land. Diese Daten werden zusammen mit einer zufälligen, auf deinem Gerät erzeugten App-ID gesendet; dein Name, deine E-Mail-Adresse und deine Konto-ID werden nicht gesendet.</p>
+<p>Wenn das Spiel abstürzt oder ein Fehler auftritt, sendet Crashlytics die Fehlerdetails, das Gerätemodell, die iOS-Version und eine zufällige Installations-ID an Google. Diese Berichte dienen nur dazu, Fehler zu finden und zu beheben.</p>
+<p>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz hängt die Analyse von deiner Auswahl im Einwilligungsdialog von Google ab: Willigst du nicht ein, erhält Google nur cookie- und kennungsfreie Signale, die für aggregierte Zählungen verwendet werden. Deine Auswahl kannst du jederzeit unter Einstellungen &gt; „Datenschutzoptionen“ ändern. Details: <a href="https://firebase.google.com/support/privacy">Firebase und Datenschutz</a>.</p>
+
 <h2>Rangliste und Meldungen</h2>
 <p>Wenn du einen Spielernamen eingibst, sind Name und Rekord in der Rangliste für alle sichtbar. Ohne Konto werden diese beiden Werte zusammen mit einer zufälligen, auf deinem Gerät erzeugten ID gesendet.</p>
 <p>Anstößige Namen werden automatisch gefiltert. Meldest du einen Spieler, wird die Meldung mit der zufälligen ID deines Geräts gespeichert; ein Name, den mehrere verschiedene Spieler melden, wird für alle ausgeblendet. Meldungen werden gelöscht, sobald der gemeldete Name geändert oder das Konto gelöscht wird.</p>
@@ -205,8 +222,8 @@
 <h2>Rechtsgrundlagen</h2>
 <ul>
   <li><b>Vertragserfüllung</b> (Art. 6 Abs. 1 lit. b DSGVO): Konto, Cloud-Speicherstand und Rangliste, weil du diese Funktionen nutzen möchtest.</li>
-  <li><b>Einwilligung</b> (lit. a): personalisierte Werbung und Tracking, soweit gesetzlich erforderlich.</li>
-  <li><b>Berechtigte Interessen</b> (lit. f): nicht personalisierte Werbung (damit das Spiel kostenlos angeboten werden kann), Filtern anstößiger Namen, Bearbeitung von Meldungen und Schutz vor Missbrauch.</li>
+  <li><b>Einwilligung</b> (lit. a): personalisierte Werbung und Tracking, soweit gesetzlich erforderlich. Analyse im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz.</li>
+  <li><b>Berechtigte Interessen</b> (lit. f): nicht personalisierte Werbung (damit das Spiel kostenlos angeboten werden kann), Filtern anstößiger Namen, Bearbeitung von Meldungen und Schutz vor Missbrauch. Analyse außerhalb dieser Regionen; Absturzberichte überall (damit das Spiel richtig funktioniert).</li>
 </ul>
 
 <h2>Deine Rechte</h2>
@@ -220,10 +237,11 @@
   <li>Meldungen: bis der gemeldete Name geändert oder das Konto gelöscht wird.</li>
   <li>Server-Protokolle: für die kurze Aufbewahrungsfrist unseres Hosting-Anbieters Supabase.</li>
   <li>Werbedaten bei Google: nach Googles eigenen Richtlinien.</li>
+  <li>Analysedaten: höchstens 14 Monate. Absturzberichte: 90 Tage.</li>
 </ul>
 
 <h2>Nutzer außerhalb der EU</h2>
-<p>Unsere Konto- und Ranglistenserver stehen in der Europäischen Union (Supabase). Google kann Werbedaten unter eigenen Schutzmaßnahmen auch außerhalb deines Landes verarbeiten. Käufe verarbeitet Apple.</p>
+<p>Unsere Konto- und Ranglistenserver stehen in der Europäischen Union (Supabase). Google kann Werbe-, Analyse- und Absturzdaten unter eigenen Schutzmaßnahmen auch außerhalb deines Landes verarbeiten. Käufe verarbeitet Apple.</p>
 
 <h2>Kinder</h2>
 <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren bzw. unter dem in ihrem Land geltenden Alter für die digitale Einwilligung (in Deutschland 16 Jahre). Wir erheben wissentlich keine Daten von ihnen. Wenn du glaubst, dass uns Daten eines Kindes vorliegen, schreib uns – wir löschen sie.</p>
@@ -241,8 +259,8 @@
 <!-- ============ ESPAÑOL ============ -->
 <section id="es" lang="es">
 <h1>Política de privacidad de Let It Fall: Domino Chain</h1>
-<p>Última actualización: 27 de noviembre de 2026</p>
-<p>Let It Fall: Domino Chain («el juego») muestra publicidad (Google AdMob). Iniciar sesión es opcional; puedes jugar todo el juego sin cuenta.</p>
+<p>Última actualización: 30 de noviembre de 2026</p>
+<p>Let It Fall: Domino Chain («el juego») muestra publicidad (Google AdMob) y mide el uso y los fallos para mejorar el juego (Google Firebase). Iniciar sesión es opcional; puedes jugar todo el juego sin cuenta.</p>
 
 <h2>Datos que se quedan en tu dispositivo</h2>
 <p>Tus ajustes, las fichas que tienes en la mesa y la lista de jugadores ocultos se guardan solo en tu dispositivo y se borran al eliminar la app. Tu récord y tu nombre de jugador también se guardan en tu dispositivo; solo salen de él si entras en la clasificación o inicias sesión (consulta más abajo).</p>
@@ -267,6 +285,11 @@
   <li>Si compras «Quitar anuncios», no se muestra publicidad y el componente de anuncios ni siquiera se inicia.</li>
 </ul>
 
+<h2>Analítica e informes de fallos</h2>
+<p>Para mejorar el juego usamos Google Firebase Analytics y Firebase Crashlytics. Analytics trata lo siguiente: niveles iniciados y terminados (número de nivel, estrellas, fichas usadas, motivo de la derrota), el resultado de las partidas de juego libre, el número de pistas, saltos y anuncios vistos, el artículo comprado y datos técnicos como el idioma del juego, el modelo del dispositivo, la versión de iOS y el país. Todo esto se envía junto con un identificador aleatorio de la app creado en tu dispositivo; no se envían tu nombre, tu correo ni el identificador de tu cuenta.</p>
+<p>Cuando el juego se cierra de forma inesperada o se produce un error, Crashlytics envía a Google los detalles del error, el modelo del dispositivo, la versión de iOS y un identificador aleatorio de instalación. Estos informes se usan solo para encontrar y corregir errores.</p>
+<p>En el Espacio Económico Europeo, el Reino Unido y Suiza, la analítica depende de tu elección en la ventana de consentimiento de Google: si no das tu consentimiento, Google solo recibe señales sin cookies ni identificadores, usadas para recuentos agregados. Puedes cambiar tu elección cuando quieras en Ajustes &gt; «Opciones de privacidad». Más información: <a href="https://firebase.google.com/support/privacy">Firebase y privacidad</a>.</p>
+
 <h2>Clasificación y denuncias</h2>
 <p>Si escribes un nombre de jugador, tu nombre y tu récord son visibles para todos en la clasificación. Sin cuenta, estos dos datos se envían junto con un identificador aleatorio creado en tu dispositivo.</p>
 <p>Los nombres ofensivos se filtran automáticamente. Si denuncias a un jugador, la denuncia se guarda con el identificador aleatorio de tu dispositivo; un nombre denunciado por varios jugadores distintos se oculta para todos. Las denuncias se borran cuando se cambia el nombre denunciado o se elimina la cuenta.</p>
@@ -277,8 +300,8 @@
 <h2>Bases jurídicas</h2>
 <ul>
   <li><b>Ejecución de un contrato:</b> cuenta, guardado en la nube y clasificación, porque tú pides estas funciones.</li>
-  <li><b>Consentimiento:</b> anuncios personalizados y rastreo, cuando la ley lo exige.</li>
-  <li><b>Interés legítimo:</b> anuncios no personalizados (para poder ofrecer el juego sin coste), filtrado de nombres ofensivos, gestión de denuncias y prevención de abusos.</li>
+  <li><b>Consentimiento:</b> anuncios personalizados y rastreo, cuando la ley lo exige. Analítica en el Espacio Económico Europeo, el Reino Unido y Suiza.</li>
+  <li><b>Interés legítimo:</b> anuncios no personalizados (para poder ofrecer el juego sin coste), filtrado de nombres ofensivos, gestión de denuncias y prevención de abusos. Analítica fuera de estas regiones; informes de fallos en todas partes (para que el juego funcione correctamente).</li>
 </ul>
 
 <h2>Tus derechos</h2>
@@ -292,10 +315,11 @@
   <li>Denuncias: hasta que se cambie el nombre denunciado o se elimine la cuenta.</li>
   <li>Registros del servidor: durante el breve plazo de conservación de nuestro proveedor, Supabase.</li>
   <li>Datos publicitarios de Google: según las políticas de Google.</li>
+  <li>Datos de analítica: hasta 14 meses. Informes de fallos: 90 días.</li>
 </ul>
 
 <h2>Usuarios de otros países</h2>
-<p>Nuestros servidores de cuentas y clasificación están en la Unión Europea (Supabase). Google puede tratar datos publicitarios fuera de tu país con sus propias garantías. Las compras las procesa Apple.</p>
+<p>Nuestros servidores de cuentas y clasificación están en la Unión Europea (Supabase). Google puede tratar datos publicitarios, de analítica y de fallos fuera de tu país con sus propias garantías. Las compras las procesa Apple.</p>
 
 <h2>Menores</h2>
 <p>El juego no está dirigido a menores de 13 años ni a quienes no alcancen la edad de consentimiento digital de su país, y no recopilamos sus datos a sabiendas. Si crees que nos han llegado datos de un menor, escríbenos y los borraremos.</p>
@@ -313,8 +337,8 @@
 <!-- ============ FRANÇAIS ============ -->
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité de Let It Fall: Domino Chain</h1>
-<p>Dernière mise à jour&nbsp;: 27&nbsp;novembre 2026</p>
-<p>Let It Fall: Domino Chain («&nbsp;le jeu&nbsp;») affiche de la publicité (Google AdMob). La connexion est facultative&nbsp;: tout le jeu se joue sans compte.</p>
+<p>Dernière mise à jour&nbsp;: 30&nbsp;novembre 2026</p>
+<p>Let It Fall: Domino Chain («&nbsp;le jeu&nbsp;») affiche de la publicité (Google AdMob) et mesure l’utilisation et les plantages pour améliorer le jeu (Google Firebase). La connexion est facultative&nbsp;: tout le jeu se joue sans compte.</p>
 
 <h2>Données qui restent sur votre appareil</h2>
 <p>Vos réglages, les dominos posés sur la table et la liste des joueurs que vous avez masqués sont enregistrés uniquement sur votre appareil et supprimés avec l’app. Votre record et votre nom de joueur sont aussi conservés sur votre appareil&nbsp;; ils n’en sortent que si vous rejoignez le classement ou vous connectez (voir ci-dessous).</p>
@@ -339,6 +363,11 @@
   <li>Si vous achetez «&nbsp;Supprimer les pubs&nbsp;», aucune publicité n’est affichée et le module publicitaire n’est jamais lancé.</li>
 </ul>
 
+<h2>Analyse et rapports de plantage</h2>
+<p>Pour améliorer le jeu, nous utilisons Google Firebase Analytics et Firebase Crashlytics. Analytics traite les éléments suivants&nbsp;: niveaux commencés et terminés (numéro du niveau, étoiles, dominos utilisés, motif de la défaite), résultat des parties en jeu libre, nombre d’indices, de passages et de publicités regardées, article acheté, ainsi que des informations techniques comme la langue du jeu, le modèle de l’appareil, la version d’iOS et le pays. Ces données sont envoyées avec un identifiant d’application aléatoire créé sur votre appareil&nbsp;; votre nom, votre e-mail et l’identifiant de votre compte ne sont pas envoyés.</p>
+<p>Lorsque le jeu plante ou qu’une erreur survient, Crashlytics envoie à Google les détails de l’erreur, le modèle de l’appareil, la version d’iOS et un identifiant d’installation aléatoire. Ces rapports servent uniquement à trouver et corriger les erreurs.</p>
+<p>Dans l’Espace économique européen, au Royaume-Uni et en Suisse, l’analyse dépend de votre choix dans la fenêtre de consentement de Google&nbsp;: si vous ne consentez pas, Google ne reçoit que des signaux sans cookie ni identifiant, utilisés pour des comptages agrégés. Vous pouvez modifier votre choix à tout moment dans Réglages &gt; «&nbsp;Options de confidentialité&nbsp;». Détails&nbsp;: <a href="https://firebase.google.com/support/privacy">Firebase et confidentialité</a>.</p>
+
 <h2>Classement et signalements</h2>
 <p>Si vous saisissez un nom de joueur, votre nom et votre record sont visibles de tous dans le classement. Sans compte, ces deux valeurs sont envoyées avec un identifiant aléatoire créé sur votre appareil.</p>
 <p>Les noms injurieux sont filtrés automatiquement. Quand vous signalez un joueur, le signalement est enregistré avec l’identifiant aléatoire de votre appareil&nbsp;; un nom signalé par plusieurs joueurs différents est masqué pour tout le monde. Les signalements sont supprimés quand le nom signalé change ou que le compte est supprimé.</p>
@@ -349,8 +378,8 @@
 <h2>Bases juridiques</h2>
 <ul>
   <li><b>Exécution d’un contrat&nbsp;:</b> compte, sauvegarde en ligne et classement, car vous demandez ces fonctions.</li>
-  <li><b>Consentement&nbsp;:</b> publicité personnalisée et suivi, lorsque la loi l’exige.</li>
-  <li><b>Intérêt légitime&nbsp;:</b> publicité non personnalisée (pour proposer le jeu sans frais), filtrage des noms injurieux, traitement des signalements et prévention des abus.</li>
+  <li><b>Consentement&nbsp;:</b> publicité personnalisée et suivi, lorsque la loi l’exige. Analyse dans l’Espace économique européen, au Royaume-Uni et en Suisse.</li>
+  <li><b>Intérêt légitime&nbsp;:</b> publicité non personnalisée (pour proposer le jeu sans frais), filtrage des noms injurieux, traitement des signalements et prévention des abus. Analyse en dehors de ces régions&nbsp;; rapports de plantage partout (pour que le jeu fonctionne correctement).</li>
 </ul>
 
 <h2>Vos droits</h2>
@@ -364,10 +393,11 @@
   <li>Signalements&nbsp;: jusqu’au changement du nom signalé ou à la suppression du compte.</li>
   <li>Journaux du serveur&nbsp;: pendant la courte durée de conservation de notre hébergeur, Supabase.</li>
   <li>Données publicitaires de Google&nbsp;: selon les règles de Google.</li>
+  <li>Données d’analyse&nbsp;: 14 mois au maximum. Rapports de plantage&nbsp;: 90 jours.</li>
 </ul>
 
 <h2>Utilisateurs hors de l’UE</h2>
-<p>Nos serveurs de comptes et de classement se trouvent dans l’Union européenne (Supabase). Google peut traiter des données publicitaires hors de votre pays avec ses propres garanties. Les achats sont traités par Apple.</p>
+<p>Nos serveurs de comptes et de classement se trouvent dans l’Union européenne (Supabase). Google peut traiter des données publicitaires, d’analyse et de plantage hors de votre pays avec ses propres garanties. Les achats sont traités par Apple.</p>
 
 <h2>Enfants</h2>
 <p>Le jeu ne s’adresse pas aux enfants de moins de 13&nbsp;ans, ni à ceux qui n’ont pas l’âge du consentement numérique dans leur pays (15&nbsp;ans en France), et nous ne collectons pas sciemment leurs données. Si vous pensez que des données d’un enfant nous sont parvenues, écrivez-nous&nbsp;: nous les supprimerons.</p>
@@ -385,8 +415,8 @@
 <!-- ============ PORTUGUÊS ============ -->
 <section id="pt" lang="pt">
 <h1>Política de privacidade do Let It Fall: Domino Chain</h1>
-<p>Última atualização: 27 de novembro de 2026</p>
-<p>O Let It Fall: Domino Chain («o jogo») exibe publicidade (Google AdMob). Iniciar sessão é opcional; o jogo inteiro funciona sem conta.</p>
+<p>Última atualização: 30 de novembro de 2026</p>
+<p>O Let It Fall: Domino Chain («o jogo») exibe publicidade (Google AdMob) e mede a utilização e as falhas para melhorar o jogo (Google Firebase). Iniciar sessão é opcional; o jogo inteiro funciona sem conta.</p>
 
 <h2>Dados que ficam no seu dispositivo</h2>
 <p>As suas definições, as peças na mesa e a lista de jogadores que ocultou ficam guardadas apenas no dispositivo e são apagadas quando remove a app. O seu recorde e o seu nome de jogador também ficam no dispositivo; só saem dele se entrar na classificação ou iniciar sessão (ver abaixo).</p>
@@ -411,6 +441,11 @@
   <li>Ao comprar «Remover anúncios», não são exibidos anúncios e o componente de publicidade nem chega a ser iniciado.</li>
 </ul>
 
+<h2>Análise e relatórios de falhas</h2>
+<p>Para melhorar o jogo, utilizamos o Google Firebase Analytics e o Firebase Crashlytics. O Analytics trata o seguinte: níveis iniciados e concluídos (número do nível, estrelas, peças usadas, motivo da derrota), o resultado das partidas de jogo livre, o número de dicas, saltos e anúncios vistos, o item comprado e dados técnicos como o idioma do jogo, o modelo do dispositivo, a versão do iOS e o país. Estes dados são enviados com um identificador aleatório da app criado no seu dispositivo; o seu nome, e-mail e identificador de conta não são enviados.</p>
+<p>Quando o jogo falha ou ocorre um erro, o Crashlytics envia à Google os detalhes do erro, o modelo do dispositivo, a versão do iOS e um identificador de instalação aleatório. Estes relatórios servem apenas para encontrar e corrigir erros.</p>
+<p>No Espaço Económico Europeu, no Reino Unido e na Suíça, a análise depende da sua escolha na janela de consentimento da Google: se não consentir, a Google recebe apenas sinais sem cookies nem identificadores, usados para contagens agregadas. Pode alterar a sua escolha a qualquer momento em Ajustes &gt; «Opções de privacidade». Detalhes: <a href="https://firebase.google.com/support/privacy">Firebase e privacidade</a>.</p>
+
 <h2>Classificação e denúncias</h2>
 <p>Se escrever um nome de jogador, o nome e o recorde ficam visíveis para todos na classificação. Sem conta, estes dois valores são enviados com um identificador aleatório criado no seu dispositivo.</p>
 <p>Nomes ofensivos são filtrados automaticamente. Ao denunciar um jogador, a denúncia é guardada com o identificador aleatório do seu dispositivo; um nome denunciado por vários jogadores diferentes fica oculto para todos. As denúncias são apagadas quando o nome denunciado muda ou a conta é excluída.</p>
@@ -421,8 +456,8 @@
 <h2>Bases legais</h2>
 <ul>
   <li><b>Execução de contrato:</b> conta, gravação na nuvem e classificação, porque é o próprio utilizador que pede estas funções.</li>
-  <li><b>Consentimento:</b> anúncios personalizados e rastreamento, quando a lei o exige.</li>
-  <li><b>Interesse legítimo:</b> anúncios não personalizados (para oferecer o jogo sem custo), filtragem de nomes ofensivos, tratamento de denúncias e prevenção de abusos.</li>
+  <li><b>Consentimento:</b> anúncios personalizados e rastreamento, quando a lei o exige. Análise no Espaço Económico Europeu, no Reino Unido e na Suíça.</li>
+  <li><b>Interesse legítimo:</b> anúncios não personalizados (para oferecer o jogo sem custo), filtragem de nomes ofensivos, tratamento de denúncias e prevenção de abusos. Análise fora destas regiões; relatórios de falhas em todo o lado (para o jogo funcionar corretamente).</li>
 </ul>
 
 <h2>Os seus direitos</h2>
@@ -436,10 +471,11 @@
   <li>Denúncias: até o nome denunciado mudar ou a conta ser excluída.</li>
   <li>Registos do servidor: pelo curto prazo de conservação do nosso fornecedor de alojamento, Supabase.</li>
   <li>Dados de publicidade da Google: segundo as políticas da Google.</li>
+  <li>Dados de análise: até 14 meses. Relatórios de falhas: 90 dias.</li>
 </ul>
 
 <h2>Utilizadores internacionais</h2>
-<p>Os nossos servidores de contas e classificação ficam na União Europeia (Supabase). A Google pode tratar dados de publicidade fora do seu país com as suas próprias salvaguardas. As compras são processadas pela Apple.</p>
+<p>Os nossos servidores de contas e classificação ficam na União Europeia (Supabase). A Google pode tratar dados de publicidade, de análise e de falhas fora do seu país com as suas próprias salvaguardas. As compras são processadas pela Apple.</p>
 
 <h2>Crianças</h2>
 <p>O jogo não se destina a crianças com menos de 13 anos, nem a quem ainda não tem a idade de consentimento digital do seu país, e não recolhemos conscientemente dados de crianças. Se achar que recebemos dados de uma criança, escreva-nos e apagamo-los.</p>
@@ -457,8 +493,8 @@
 <!-- ============ العربية ============ -->
 <section id="ar" lang="ar" dir="rtl">
 <h1>سياسة الخصوصية للعبة Let It Fall: Domino Chain</h1>
-<p>آخر تحديث: 27 نوفمبر 2026</p>
-<p>تعرض لعبة Let It Fall: Domino Chain (ويُشار إليها هنا بـ«اللعبة») إعلانات من Google AdMob. تسجيل الدخول اختياري، ويمكنك لعب اللعبة كاملةً دون حساب.</p>
+<p>آخر تحديث: 30 نوفمبر 2026</p>
+<p>تعرض لعبة Let It Fall: Domino Chain (ويُشار إليها هنا بـ«اللعبة») إعلانات من Google AdMob، كما تقيس الاستخدام والأعطال لتحسين اللعبة (Google Firebase). تسجيل الدخول اختياري، ويمكنك لعب اللعبة كاملةً دون حساب.</p>
 
 <h2>بيانات تبقى على جهازك</h2>
 <p>تُحفظ إعداداتك وترتيب القطع على الطاولة وقائمة اللاعبين الذين أخفيتهم على جهازك فقط، وتُحذف عند حذف التطبيق. ويُحفظ رقمك القياسي واسم اللاعب على جهازك أيضًا، ولا يغادرانه إلا إذا انضممت إلى الترتيب أو سجّلت الدخول (انظر أدناه).</p>
@@ -483,6 +519,11 @@
   <li>عند شراء «إزالة الإعلانات» لا تُعرض أي إعلانات ولا يُشغَّل مكوّن الإعلانات أصلًا.</li>
 </ul>
 
+<h2>التحليلات وتقارير الأعطال</h2>
+<p>لتحسين اللعبة نستخدم Google Firebase Analytics وFirebase Crashlytics. يعالج Analytics ما يلي: المراحل التي بدأتها وأنهيتها (رقم المرحلة والنجوم والقطع المستخدمة وسبب الخسارة)، ونتيجة جولات اللعب الحر، وعدد التلميحات وحالات التخطي والإعلانات المشاهَدة، والعنصر المشترى، وبيانات تقنية مثل لغة اللعبة وطراز الجهاز وإصدار iOS والبلد. تُرسل هذه البيانات مع معرّف عشوائي للتطبيق يُنشأ على جهازك؛ ولا يُرسل اسمك ولا بريدك الإلكتروني ولا معرّف حسابك.</p>
+<p>عندما تتوقف اللعبة بشكل مفاجئ أو يحدث خطأ، يرسل Crashlytics إلى Google تفاصيل الخطأ وطراز الجهاز وإصدار iOS ومعرّف تثبيت عشوائيًا. تُستخدم هذه التقارير فقط لاكتشاف الأخطاء وإصلاحها.</p>
+<p>في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، تعتمد التحليلات على اختيارك في نافذة الموافقة من Google: إذا لم توافق، تتلقى Google فقط إشارات خالية من ملفات تعريف الارتباط والمعرّفات تُستخدم للعدّ الإجمالي. يمكنك تغيير اختيارك في أي وقت من الإعدادات &gt; «خيارات الخصوصية». التفاصيل: <a href="https://firebase.google.com/support/privacy">Firebase والخصوصية</a>.</p>
+
 <h2>الترتيب والبلاغات</h2>
 <p>إذا كتبت اسم لاعب، يظهر اسمك ورقمك القياسي للجميع في الترتيب. ومن دون حساب، تُرسل هاتان القيمتان مع معرّف عشوائي يُنشأ على جهازك.</p>
 <p>تُصفّى الأسماء المسيئة تلقائيًا. عند الإبلاغ عن لاعب، يُحفظ البلاغ مع المعرّف العشوائي لجهازك، والاسم الذي يبلّغ عنه عدة لاعبين مختلفين يُخفى عن الجميع. تُحذف البلاغات عند تغيير الاسم المُبلَّغ عنه أو حذف الحساب.</p>
@@ -493,8 +534,8 @@
 <h2>الأسس القانونية</h2>
 <ul>
   <li><b>تنفيذ العقد:</b> الحساب والحفظ السحابي والترتيب، لأنك تطلب هذه الميزات.</li>
-  <li><b>الموافقة:</b> الإعلانات المخصّصة والتتبّع، حيث يشترط القانون ذلك.</li>
-  <li><b>المصلحة المشروعة:</b> الإعلانات غير المخصّصة (لتقديم اللعبة دون مقابل)، وتصفية الأسماء المسيئة، ومعالجة البلاغات، ومنع إساءة الاستخدام.</li>
+  <li><b>الموافقة:</b> الإعلانات المخصّصة والتتبّع، حيث يشترط القانون ذلك. التحليلات في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا.</li>
+  <li><b>المصلحة المشروعة:</b> الإعلانات غير المخصّصة (لتقديم اللعبة دون مقابل)، وتصفية الأسماء المسيئة، ومعالجة البلاغات، ومنع إساءة الاستخدام. التحليلات خارج هذه المناطق؛ وتقارير الأعطال في كل مكان (لكي تعمل اللعبة بشكل سليم).</li>
 </ul>
 
 <h2>حقوقك</h2>
@@ -508,10 +549,11 @@
   <li>البلاغات: حتى يتغيّر الاسم المُبلَّغ عنه أو يُحذف الحساب.</li>
   <li>سجلات الخادم: طوال مدة الاحتفاظ القصيرة لدى مزوّد الاستضافة Supabase.</li>
   <li>بيانات الإعلانات لدى Google: وفق سياسات Google.</li>
+  <li>بيانات التحليلات: حتى 14 شهرًا. تقارير الأعطال: 90 يومًا.</li>
 </ul>
 
 <h2>المستخدمون الدوليون</h2>
-<p>تقع خوادم الحسابات والترتيب لدينا في الاتحاد الأوروبي (Supabase). وقد تعالج Google بيانات الإعلانات خارج بلدك وفق ضماناتها الخاصة. وتعالج Apple عمليات الشراء.</p>
+<p>تقع خوادم الحسابات والترتيب لدينا في الاتحاد الأوروبي (Supabase). وقد تعالج Google بيانات الإعلانات والتحليلات والأعطال خارج بلدك وفق ضماناتها الخاصة. وتعالج Apple عمليات الشراء.</p>
 
 <h2>الأطفال</h2>
 <p>اللعبة غير موجّهة للأطفال دون 13 عامًا أو دون سن الموافقة الرقمية في بلدهم، ولا نجمع بياناتهم عن علم. إذا كنت تعتقد أن بيانات طفل وصلت إلينا، راسلنا وسنحذفها.</p>
@@ -529,8 +571,8 @@
 <!-- ============ हिन्दी ============ -->
 <section id="hi" lang="hi">
 <h1>Let It Fall: Domino Chain की गोपनीयता नीति</h1>
-<p>पिछला अपडेट: 27 नवंबर 2026</p>
-<p>Let It Fall: Domino Chain ("गेम") में विज्ञापन दिखते हैं (Google AdMob)। साइन इन करना ज़रूरी नहीं है; पूरा गेम बिना खाते के खेला जा सकता है।</p>
+<p>पिछला अपडेट: 30 नवंबर 2026</p>
+<p>Let It Fall: Domino Chain ("गेम") में विज्ञापन दिखते हैं (Google AdMob) और गेम को बेहतर बनाने के लिए उपयोग व क्रैश मापे जाते हैं (Google Firebase)। साइन इन करना ज़रूरी नहीं है; पूरा गेम बिना खाते के खेला जा सकता है।</p>
 
 <h2>जो डेटा आपके डिवाइस पर ही रहता है</h2>
 <p>आपकी सेटिंग्स, मेज़ पर रखी टाइलें और आपके छिपाए गए खिलाड़ियों की सूची सिर्फ़ आपके डिवाइस पर रहती है और ऐप हटाने पर मिट जाती है। आपका रिकॉर्ड और खिलाड़ी का नाम भी आपके डिवाइस पर रहते हैं; ये तभी डिवाइस से बाहर जाते हैं जब आप रैंकिंग में शामिल होते हैं या साइन इन करते हैं (नीचे देखें)।</p>
@@ -555,6 +597,11 @@
   <li>"विज्ञापन हटाएँ" ख़रीदने पर कोई विज्ञापन नहीं दिखता और विज्ञापन वाला हिस्सा शुरू ही नहीं होता।</li>
 </ul>
 
+<h2>एनालिटिक्स और क्रैश रिपोर्ट</h2>
+<p>गेम को बेहतर बनाने के लिए हम Google Firebase Analytics और Firebase Crashlytics का उपयोग करते हैं। Analytics ये चीज़ें प्रोसेस करता है: शुरू और पूरे किए गए लेवल (लेवल नंबर, सितारे, इस्तेमाल हुई टाइलें, हारने का कारण), फ़्री प्ले राउंड का नतीजा, संकेत, स्किप और देखे गए विज्ञापनों की संख्या, ख़रीदा गया आइटम, और गेम की भाषा, डिवाइस मॉडल, iOS संस्करण व देश जैसी तकनीकी जानकारी। ये सब आपके डिवाइस पर बनी एक रैंडम ऐप आईडी के साथ भेजा जाता है; आपका नाम, ईमेल और खाता आईडी नहीं भेजे जाते।</p>
+<p>जब गेम क्रैश होता है या कोई त्रुटि आती है, तो Crashlytics त्रुटि का ब्योरा, डिवाइस मॉडल, iOS संस्करण और एक रैंडम इंस्टॉलेशन आईडी Google को भेजता है। इन रिपोर्ट का उपयोग केवल त्रुटियाँ ढूँढने और ठीक करने के लिए होता है।</p>
+<p>यूरोपीय आर्थिक क्षेत्र (EEA), यूनाइटेड किंगडम और स्विट्ज़रलैंड में एनालिटिक्स Google की सहमति विंडो में आपकी पसंद पर निर्भर है: सहमति न देने पर Google को केवल कुकी-रहित और पहचान-रहित संकेत मिलते हैं, जो कुल गिनती के लिए इस्तेमाल होते हैं। अपनी पसंद आप कभी भी सेटिंग्स &gt; "गोपनीयता विकल्प" में बदल सकते हैं। ब्योरा: <a href="https://firebase.google.com/support/privacy">Firebase और गोपनीयता</a>।</p>
+
 <h2>रैंकिंग और रिपोर्ट</h2>
 <p>खिलाड़ी नाम लिखने पर आपका नाम और सबसे अच्छा स्कोर रैंकिंग में सबको दिखता है। बिना खाते के ये दोनों आपके डिवाइस पर बनी एक रैंडम ID के साथ भेजे जाते हैं।</p>
 <p>आपत्तिजनक नाम अपने-आप छाँट दिए जाते हैं। किसी खिलाड़ी की रिपोर्ट करने पर रिपोर्ट आपके डिवाइस की रैंडम ID के साथ सहेजी जाती है; जिस नाम की कई अलग-अलग खिलाड़ी रिपोर्ट करें, वह सबके लिए छिप जाता है। रिपोर्ट किया गया नाम बदलने या खाता हटने पर रिपोर्ट मिटा दी जाती हैं।</p>
@@ -565,8 +612,8 @@
 <h2>क़ानूनी आधार</h2>
 <ul>
   <li><b>अनुबंध का पालन:</b> खाता, क्लाउड सेव और रैंकिंग, क्योंकि ये सुविधाएँ आप चुनते हैं।</li>
-  <li><b>सहमति:</b> वैयक्तिकृत विज्ञापन और ट्रैकिंग, जहाँ क़ानून सहमति माँगता है।</li>
-  <li><b>वैध हित:</b> गैर-वैयक्तिकृत विज्ञापन (ताकि गेम बिना शुल्क दिया जा सके), आपत्तिजनक नाम छाँटना, रिपोर्ट देखना और दुरुपयोग रोकना।</li>
+  <li><b>सहमति:</b> वैयक्तिकृत विज्ञापन और ट्रैकिंग, जहाँ क़ानून सहमति माँगता है। यूरोपीय आर्थिक क्षेत्र, यूनाइटेड किंगडम और स्विट्ज़रलैंड में एनालिटिक्स।</li>
+  <li><b>वैध हित:</b> गैर-वैयक्तिकृत विज्ञापन (ताकि गेम बिना शुल्क दिया जा सके), आपत्तिजनक नाम छाँटना, रिपोर्ट देखना और दुरुपयोग रोकना। इन क्षेत्रों के बाहर एनालिटिक्स; हर जगह क्रैश रिपोर्ट (ताकि गेम ठीक से चले)।</li>
 </ul>
 
 <h2>आपके अधिकार</h2>
@@ -580,10 +627,11 @@
   <li>रिपोर्ट: रिपोर्ट किया गया नाम बदलने या खाता हटने तक।</li>
   <li>सर्वर लॉग: हमारे होस्टिंग प्रदाता Supabase की छोटी अवधि तक।</li>
   <li>Google का विज्ञापन डेटा: Google की अपनी नीतियों के अनुसार।</li>
+  <li>एनालिटिक्स डेटा: अधिकतम 14 महीने। क्रैश रिपोर्ट: 90 दिन।</li>
 </ul>
 
 <h2>अंतरराष्ट्रीय उपयोगकर्ता</h2>
-<p>हमारे खाता और रैंकिंग सर्वर यूरोपीय संघ में हैं (Supabase)। Google अपने सुरक्षा उपायों के तहत विज्ञापन डेटा आपके देश के बाहर भी प्रोसेस कर सकता है। ख़रीदारी Apple प्रोसेस करता है।</p>
+<p>हमारे खाता और रैंकिंग सर्वर यूरोपीय संघ में हैं (Supabase)। Google अपने सुरक्षा उपायों के तहत विज्ञापन, एनालिटिक्स और क्रैश डेटा आपके देश के बाहर भी प्रोसेस कर सकता है। ख़रीदारी Apple प्रोसेस करता है।</p>
 
 <h2>बच्चे</h2>
 <p>यह गेम 13 साल से कम उम्र के बच्चों या अपने देश की डिजिटल सहमति की उम्र से छोटे लोगों के लिए नहीं है, और हम जान-बूझकर उनका डेटा नहीं लेते। अगर आपको लगता है कि किसी बच्चे का डेटा हम तक पहुँचा है, तो हमें लिखें; हम उसे मिटा देंगे।</p>
@@ -601,8 +649,8 @@
 <!-- ============ বাংলা ============ -->
 <section id="bn" lang="bn">
 <h1>Let It Fall: Domino Chain-এর গোপনীয়তা নীতি</h1>
-<p>সর্বশেষ হালনাগাদ: ২৭ নভেম্বর ২০২৬</p>
-<p>Let It Fall: Domino Chain ("গেম") বিজ্ঞাপন দেখায় (Google AdMob)। সাইন ইন করা ঐচ্ছিক; অ্যাকাউন্ট ছাড়াই পুরো গেম খেলা যায়।</p>
+<p>সর্বশেষ হালনাগাদ: ৩০ নভেম্বর ২০২৬</p>
+<p>Let It Fall: Domino Chain ("গেম") বিজ্ঞাপন দেখায় (Google AdMob) এবং গেম উন্নত করতে ব্যবহার ও ক্র্যাশ পরিমাপ করে (Google Firebase)। সাইন ইন করা ঐচ্ছিক; অ্যাকাউন্ট ছাড়াই পুরো গেম খেলা যায়।</p>
 
 <h2>যে তথ্য আপনার ডিভাইসেই থাকে</h2>
 <p>আপনার সেটিংস, টেবিলে সাজানো টাইল আর আপনার লুকানো খেলোয়াড়দের তালিকা শুধু আপনার ডিভাইসে থাকে এবং অ্যাপ মুছলে মুছে যায়। আপনার সেরা স্কোর আর খেলোয়াড়ের নামও আপনার ডিভাইসে থাকে; শুধু র‍্যাঙ্কিংয়ে যোগ দিলে বা সাইন ইন করলে সেগুলো ডিভাইসের বাইরে যায় (নিচে দেখুন)।</p>
@@ -627,6 +675,11 @@
   <li>"বিজ্ঞাপন সরান" কিনলে কোনো বিজ্ঞাপন দেখানো হয় না এবং বিজ্ঞাপনের অংশটি চালুই হয় না।</li>
 </ul>
 
+<h2>অ্যানালিটিক্স ও ক্র্যাশ রিপোর্ট</h2>
+<p>গেম উন্নত করতে আমরা Google Firebase Analytics ও Firebase Crashlytics ব্যবহার করি। Analytics এগুলো প্রক্রিয়া করে: শুরু ও শেষ করা লেভেল (লেভেল নম্বর, তারা, ব্যবহৃত টাইল, হারার কারণ), ফ্রি প্লে রাউন্ডের ফলাফল, ইঙ্গিত, স্কিপ ও দেখা বিজ্ঞাপনের সংখ্যা, কেনা আইটেম, এবং গেমের ভাষা, ডিভাইস মডেল, iOS সংস্করণ ও দেশের মতো প্রযুক্তিগত তথ্য। এগুলো আপনার ডিভাইসে তৈরি একটি র‍্যান্ডম অ্যাপ আইডির সঙ্গে পাঠানো হয়; আপনার নাম, ইমেইল ও অ্যাকাউন্ট আইডি পাঠানো হয় না।</p>
+<p>গেম ক্র্যাশ করলে বা কোনো ত্রুটি হলে Crashlytics ত্রুটির বিবরণ, ডিভাইস মডেল, iOS সংস্করণ এবং একটি র‍্যান্ডম ইনস্টলেশন আইডি Google-এর কাছে পাঠায়। এই রিপোর্ট শুধু ত্রুটি খুঁজে ঠিক করার জন্য ব্যবহার করা হয়।</p>
+<p>ইউরোপীয় অর্থনৈতিক অঞ্চল, যুক্তরাজ্য ও সুইজারল্যান্ডে অ্যানালিটিক্স Google-এর সম্মতি উইন্ডোতে আপনার পছন্দের ওপর নির্ভর করে: সম্মতি না দিলে Google শুধু কুকিবিহীন ও শনাক্তকারীবিহীন সংকেত পায়, যা মোট গণনার কাজে লাগে। আপনার পছন্দ যেকোনো সময় সেটিংস &gt; "গোপনীয়তার বিকল্প" থেকে বদলাতে পারেন। বিস্তারিত: <a href="https://firebase.google.com/support/privacy">Firebase ও গোপনীয়তা</a>।</p>
+
 <h2>র‍্যাঙ্কিং ও রিপোর্ট</h2>
 <p>খেলোয়াড়ের নাম লিখলে আপনার নাম ও সেরা স্কোর র‍্যাঙ্কিংয়ে সবাই দেখতে পায়। অ্যাকাউন্ট ছাড়া এই দুটি তথ্য আপনার ডিভাইসে তৈরি একটি এলোমেলো আইডির সঙ্গে পাঠানো হয়।</p>
 <p>আপত্তিকর নাম স্বয়ংক্রিয়ভাবে ছেঁকে ফেলা হয়। কোনো খেলোয়াড়কে রিপোর্ট করলে রিপোর্টটি আপনার ডিভাইসের এলোমেলো আইডির সঙ্গে রাখা হয়; একাধিক ভিন্ন খেলোয়াড় যে নাম রিপোর্ট করে, তা সবার কাছ থেকে লুকানো হয়। রিপোর্ট করা নাম বদলালে বা অ্যাকাউন্ট মুছলে রিপোর্টগুলোও মুছে যায়।</p>
@@ -637,8 +690,8 @@
 <h2>আইনি ভিত্তি</h2>
 <ul>
   <li><b>চুক্তি পালন:</b> অ্যাকাউন্ট, ক্লাউড সেভ ও র‍্যাঙ্কিং, কারণ এই সুবিধাগুলো আপনিই চান।</li>
-  <li><b>সম্মতি:</b> ব্যক্তিগতকৃত বিজ্ঞাপন ও ট্র্যাকিং, যেখানে আইন সম্মতি চায়।</li>
-  <li><b>বৈধ স্বার্থ:</b> ব্যক্তিগতকৃত নয় এমন বিজ্ঞাপন (যাতে গেমটি বিনা খরচে দেওয়া যায়), আপত্তিকর নাম ছাঁকা, রিপোর্ট দেখা ও অপব্যবহার ঠেকানো।</li>
+  <li><b>সম্মতি:</b> ব্যক্তিগতকৃত বিজ্ঞাপন ও ট্র্যাকিং, যেখানে আইন সম্মতি চায়। ইউরোপীয় অর্থনৈতিক অঞ্চল, যুক্তরাজ্য ও সুইজারল্যান্ডে অ্যানালিটিক্স।</li>
+  <li><b>বৈধ স্বার্থ:</b> ব্যক্তিগতকৃত নয় এমন বিজ্ঞাপন (যাতে গেমটি বিনা খরচে দেওয়া যায়), আপত্তিকর নাম ছাঁকা, রিপোর্ট দেখা ও অপব্যবহার ঠেকানো। এই অঞ্চলগুলোর বাইরে অ্যানালিটিক্স; সব জায়গায় ক্র্যাশ রিপোর্ট (যাতে গেম ঠিকভাবে চলে)।</li>
 </ul>
 
 <h2>আপনার অধিকার</h2>
@@ -652,10 +705,11 @@
   <li>রিপোর্ট: রিপোর্ট করা নাম বদলানো বা অ্যাকাউন্ট মোছা পর্যন্ত।</li>
   <li>সার্ভার লগ: আমাদের হোস্টিং প্রদানকারী Supabase-এর স্বল্প সংরক্ষণকাল পর্যন্ত।</li>
   <li>Google-এর বিজ্ঞাপন তথ্য: Google-এর নিজস্ব নীতি অনুযায়ী।</li>
+  <li>অ্যানালিটিক্স তথ্য: সর্বোচ্চ ১৪ মাস। ক্র্যাশ রিপোর্ট: ৯০ দিন।</li>
 </ul>
 
 <h2>আন্তর্জাতিক ব্যবহারকারী</h2>
-<p>আমাদের অ্যাকাউন্ট ও র‍্যাঙ্কিং সার্ভার ইউরোপীয় ইউনিয়নে (Supabase)। Google নিজস্ব সুরক্ষাব্যবস্থার অধীনে আপনার দেশের বাইরেও বিজ্ঞাপনের তথ্য প্রক্রিয়া করতে পারে। কেনাকাটা প্রক্রিয়া করে Apple।</p>
+<p>আমাদের অ্যাকাউন্ট ও র‍্যাঙ্কিং সার্ভার ইউরোপীয় ইউনিয়নে (Supabase)। Google নিজস্ব সুরক্ষাব্যবস্থার অধীনে আপনার দেশের বাইরেও বিজ্ঞাপন, অ্যানালিটিক্স ও ক্র্যাশের তথ্য প্রক্রিয়া করতে পারে। কেনাকাটা প্রক্রিয়া করে Apple।</p>
 
 <h2>শিশু</h2>
 <p>গেমটি ১৩ বছরের কম বয়সী শিশু বা নিজের দেশের ডিজিটাল সম্মতির বয়সের নিচের কারও জন্য নয়, এবং আমরা জেনেশুনে তাদের তথ্য সংগ্রহ করি না। কোনো শিশুর তথ্য আমাদের কাছে এসেছে মনে হলে লিখুন; আমরা তা মুছে দেব।</p>
@@ -673,8 +727,8 @@
 <!-- ============ 简体中文 ============ -->
 <section id="zh" lang="zh-Hans">
 <h1>Let It Fall: Domino Chain 隐私政策</h1>
-<p>最后更新：2026 年 11 月 27 日</p>
-<p>Let It Fall: Domino Chain（以下简称“本游戏”）会展示广告（Google AdMob）。登录是可选的，不注册账号也能玩完整的游戏。</p>
+<p>最后更新：2026 年 11 月 30 日</p>
+<p>Let It Fall: Domino Chain（以下简称“本游戏”）会展示广告（Google AdMob），并为改进游戏而衡量使用情况和崩溃（Google Firebase）。登录是可选的，不注册账号也能玩完整的游戏。</p>
 
 <h2>只保存在你设备上的数据</h2>
 <p>你的设置、桌上摆放的骨牌以及你隐藏的玩家列表只保存在你的设备上，删除应用后即被清除。你的最高分和玩家名也保存在设备上，只有当你加入排行榜或登录时才会上传（见下文）。</p>
@@ -699,6 +753,11 @@
   <li>购买“移除广告”后，不再展示任何广告，广告组件也不会启动。</li>
 </ul>
 
+<h2>分析与崩溃报告</h2>
+<p>为改进游戏，我们使用 Google Firebase Analytics 和 Firebase Crashlytics。Analytics 会处理以下内容：开始和完成的关卡（关卡编号、星级、使用的牌数、失败原因）、自由模式的对局结果、提示、跳过和观看广告的次数、购买的商品，以及游戏语言、设备型号、iOS 版本、国家或地区等技术信息。这些数据会与设备上生成的随机应用 ID 一起发送；你的姓名、邮箱和账号 ID 不会被发送。</p>
+<p>游戏崩溃或出现错误时，Crashlytics 会把错误详情、设备型号、iOS 版本和随机安装 ID 发送给 Google。这些报告仅用于查找和修复错误。</p>
+<p>在欧洲经济区、英国和瑞士，分析取决于你在 Google 同意窗口中的选择：如果你不同意，Google 只会收到不含 Cookie 和标识符、用于汇总计数的信号。你可以随时在设置 &gt; 隐私选项中更改选择。详情：<a href="https://firebase.google.com/support/privacy">Firebase 与隐私</a>。</p>
+
 <h2>排行榜与举报</h2>
 <p>如果你填写了玩家名称，你的名称和最高分将在排行榜上对所有人可见。未登录时，这两项会与你设备上随机生成的 ID 一起发送。</p>
 <p>不当名称会被自动过滤。你举报某位玩家时，举报会与你设备的随机 ID 一起保存；被多位不同玩家举报的名称将对所有人隐藏。被举报的名称更改或账号删除后，相关举报也会被删除。</p>
@@ -709,8 +768,8 @@
 <h2>法律依据</h2>
 <ul>
   <li><b>履行合同：</b>账号、云端存档和排行榜，因为这些功能是你主动使用的。</li>
-  <li><b>同意：</b>在法律要求征得同意的地区，用于个性化广告和跟踪。</li>
-  <li><b>正当利益：</b>非个性化广告（使游戏得以免费提供）、过滤不当名称、处理举报和防止滥用。</li>
+  <li><b>同意：</b>在法律要求征得同意的地区，用于个性化广告和跟踪。在欧洲经济区、英国和瑞士用于分析。</li>
+  <li><b>正当利益：</b>非个性化广告（使游戏得以免费提供）、过滤不当名称、处理举报和防止滥用。在这些地区以外用于分析；在所有地区用于崩溃报告（确保游戏正常运行）。</li>
 </ul>
 
 <h2>你的权利</h2>
@@ -724,10 +783,11 @@
   <li>举报：直到被举报的名称更改或账号被删除。</li>
   <li>服务器日志：按我们的托管服务商 Supabase 的短期保存期限。</li>
   <li>Google 的广告数据：按 Google 自己的政策。</li>
+  <li>分析数据：最多 14 个月。崩溃报告：90 天。</li>
 </ul>
 
 <h2>国际用户</h2>
-<p>我们的账号和排行榜服务器位于欧盟（Supabase）。Google 可能在其自身保障措施下，在你所在国家或地区以外处理广告数据。购买由 Apple 处理。</p>
+<p>我们的账号和排行榜服务器位于欧盟（Supabase）。Google 可能在其自身保障措施下，在你所在国家或地区以外处理广告、分析和崩溃数据。购买由 Apple 处理。</p>
 
 <h2>儿童</h2>
 <p>本游戏并非面向 13 岁以下儿童，或未达到其所在国家或地区数字同意年龄的用户，我们不会在知情的情况下收集他们的个人数据（在中国大陆，我们不会在知情的情况下处理 14 周岁以下未成年人的个人信息）。如果你认为我们收到了儿童的数据，请联系我们，我们会将其删除。</p>
